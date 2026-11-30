@@ -1,6 +1,6 @@
 {
     "name": "Jinasena : Meta : ERP",
-    "version": "17.0.1.0.46",
+    "version": "17.0.1.0.47",
     "summary": "Meta-module: installing this pulls all 18 Jinasena companion modules; "
     "upgrading it cascades to every declared dep.",
     "author": "Jinasena Agricultural Machinery (Pvt) Ltd.",
@@ -39,6 +39,8 @@
         "Jinasena_Transfer_Order",
         "Jinasena_Back_Date_Entries",
         "Jinasena_Payroll_Upgrade",
+        # v17.0.1.0.47: Tour Recorder (guided tours / user guides, no data).
+        "tour_recorder",
         # NOTE: Jinasena_TestDataMigration + Jinasena_MasterData_* are
         # test-env-only modules. Never depend on them from this meta.
     ],
