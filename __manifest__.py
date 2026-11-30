@@ -1,6 +1,6 @@
 {
     "name": "Jinasena : Meta : ERP",
-    "version": "17.0.1.0.45",
+    "version": "17.0.1.0.46",
     "summary": "Meta-module: installing this pulls all 18 Jinasena companion modules; "
     "upgrading it cascades to every declared dep.",
     "author": "Jinasena Agricultural Machinery (Pvt) Ltd.",
@@ -34,6 +34,11 @@
         # of Jinasena_All installs it + unblocks the dropbox.auth.code
         # model / view / ACL audit items.
         "auto_database_backup",
+        # v17.0.1.0.46: the three apps added after the rename (functional, no
+        # data). Upgrading this meta installs them where they are missing.
+        "Jinasena_Transfer_Order",
+        "Jinasena_Back_Date_Entries",
+        "Jinasena_Payroll_Upgrade",
         # NOTE: Jinasena_TestDataMigration + Jinasena_MasterData_* are
         # test-env-only modules. Never depend on them from this meta.
     ],
