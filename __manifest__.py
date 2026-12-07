@@ -1,6 +1,6 @@
 {
     "name": "Jinasena : Meta : ERP",
-    "version": "17.0.1.0.48",
+    "version": "17.0.1.0.49",
     "summary": "Meta-module: installing this pulls all 18 Jinasena companion modules; "
     "upgrading it cascades to every declared dep.",
     "author": "Jinasena Agricultural Machinery (Pvt) Ltd.",
@@ -8,7 +8,6 @@
     "license": "LGPL-3",
     "depends": [
         "bank-data",
-        "seed_master_data_and_settings",
         "BugFix-Approvals",
         "BugFix-Analytics",
         "BugFix-HR",
