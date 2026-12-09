@@ -1,6 +1,6 @@
 {
     "name": "Jinasena : Meta : ERP",
-    "version": "17.0.1.0.49",
+    "version": "17.0.1.0.50",
     "summary": "Meta-module: installing this pulls all 18 Jinasena companion modules; "
     "upgrading it cascades to every declared dep.",
     "author": "Jinasena Agricultural Machinery (Pvt) Ltd.",
@@ -48,5 +48,13 @@
     ],
     # v17.0.1.0.44: repair Studio server actions broken by the 15->17 migration
     # on install too (BugFix-Studio-Misc's repairs only ran on upgrade).
+    # v17.0.1.0.50: forms - two field columns balanced by height (pilot; system
+    # parameter Jinasena_All.balanced_form_models: empty = pilot forms, a list of
+    # models, "all" or "off").
+    "assets": {
+        "web.assets_backend": [
+            "Jinasena_All/static/src/form_balance/*",
+        ],
+    },
     "post_init_hook": "post_init_hook",
 }
