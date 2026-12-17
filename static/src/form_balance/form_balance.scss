@@ -1,0 +1,24 @@
+// Two field columns balanced by height (see form_balance.js). Only a block that holds
+// exactly two inner groups and nothing else (no title, no loose field): a titled or
+// mixed block keeps Odoo's layout. Desktop only; narrow screens stay one column.
+@include media-breakpoint-up(lg) {
+    .o_form_view .o_group.o_jin_balanced:not(:has(> :not(.o_inner_group))):not(:has(> .o_inner_group > :not(.o_wrap_field))) {
+        display: block;
+        column-count: 2;
+        column-gap: 3rem;
+        margin-left: 0;
+        margin-right: 0;
+
+        > .o_inner_group {
+            display: contents;
+        }
+
+        // each field row stays whole and keeps one label width, so the values line up
+        .o_wrap_field {
+            display: grid !important;
+            grid-template-columns: 150px minmax(0, 1fr);
+            break-inside: avoid;
+            margin-bottom: 0;
+        }
+    }
+}
