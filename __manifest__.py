@@ -1,6 +1,6 @@
 {
     "name": "Jinasena : Meta : ERP",
-    "version": "17.0.1.0.51",
+    "version": "17.0.1.0.52",
     "summary": "Meta-module: installing this pulls all 18 Jinasena companion modules; "
     "upgrading it cascades to every declared dep.",
     "author": "Jinasena Agricultural Machinery (Pvt) Ltd.",
@@ -43,6 +43,9 @@
         # v17.0.1.0.48: access-right features (forbidden page, developer mode
         # only for "Developer Mode Allowed").
         "Jinasena_Access_Rights",
+        # v17.0.1.0.52: Special Projects - the pieces the ported apps were missing
+        # compared with the user manual (functional, no data).
+        "Jinasena_Projects",
         # NOTE: Jinasena_TestDataMigration + Jinasena_MasterData_* are
         # test-env-only modules. Never depend on them from this meta.
     ],
